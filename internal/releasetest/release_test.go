@@ -17,6 +17,7 @@ func TestReleaseDryRunPlansPresentModulesWithoutMutation(t *testing.T) {
 		"go.mod",
 		"transport/valkey/go.mod",
 		"adapters/go-command/go.mod",
+		"adapters/go-admin/go.mod",
 	}
 	before := readFiles(t, repository, moduleFiles)
 
@@ -35,14 +36,18 @@ func TestReleaseDryRunPlansPresentModulesWithoutMutation(t *testing.T) {
 		"root-requirement: transport/valkey github.com/goliatone/go-messaging@v0.99.0",
 		"removed-replacement: transport/valkey github.com/goliatone/go-messaging",
 		"root-requirement: adapters/go-command github.com/goliatone/go-messaging@v0.99.0",
+		"root-requirement: adapters/go-admin github.com/goliatone/go-messaging@v0.99.0",
+		"sibling-requirement: adapters/go-admin github.com/goliatone/go-messaging/transport/valkey@v0.99.0",
 		"removed-replacement: adapters/go-command github.com/goliatone/go-messaging",
 		"preserved-requirement: adapters/go-command github.com/goliatone/go-command@" + commandVersion,
 		"module-tag: transport/valkey/v0.99.0",
 		"module-tag: adapters/go-command/v0.99.0",
+		"module-tag: adapters/go-admin/v0.99.0",
 		"atomic-push-ref: HEAD:main",
 		"atomic-push-ref: refs/tags/v0.99.0",
 		"atomic-push-ref: refs/tags/transport/valkey/v0.99.0",
 		"atomic-push-ref: refs/tags/adapters/go-command/v0.99.0",
+		"atomic-push-ref: refs/tags/adapters/go-admin/v0.99.0",
 	}
 	for _, want := range wantLines {
 		if !bytes.Contains(output, []byte(want)) {

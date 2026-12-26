@@ -56,36 +56,36 @@ require (
 	github.com/gofiber/utils v1.2.0 // indirect
 	github.com/gofiber/utils/v2 v2.6.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
-	github.com/goliatone/go-auth v0.45.6 // indirect
-	github.com/goliatone/go-auth/adapters/featuregate v0.45.6 // indirect
-	github.com/goliatone/go-cms v0.60.7 // indirect
-	github.com/goliatone/go-command v0.24.3 // indirect
+	github.com/goliatone/go-auth v0.46.0 // indirect
+	github.com/goliatone/go-auth/adapters/featuregate v0.46.0 // indirect
+	github.com/goliatone/go-cms v0.61.0 // indirect
+	github.com/goliatone/go-command v0.26.1 // indirect
 	github.com/goliatone/go-composite-fs v0.3.0 // indirect
-	github.com/goliatone/go-config v0.15.0 // indirect
-	github.com/goliatone/go-crud v0.27.1 // indirect
-	github.com/goliatone/go-crud/gql v0.27.1 // indirect
+	github.com/goliatone/go-config v0.15.1 // indirect
+	github.com/goliatone/go-crud v0.28.0 // indirect
+	github.com/goliatone/go-crud/gql v0.28.0 // indirect
 	github.com/goliatone/go-dashboard v0.15.8 // indirect
 	github.com/goliatone/go-errors v0.12.0 // indirect
-	github.com/goliatone/go-featuregate v0.6.1 // indirect
+	github.com/goliatone/go-featuregate v0.6.3 // indirect
 	github.com/goliatone/go-formgen v0.35.1 // indirect
 	github.com/goliatone/go-i18n v0.5.0 // indirect
 	github.com/goliatone/go-job v0.20.0 // indirect
 	github.com/goliatone/go-logger v0.10.1 // indirect
 	github.com/goliatone/go-masker v0.2.0 // indirect
-	github.com/goliatone/go-notifications v0.16.4 // indirect
+	github.com/goliatone/go-notifications v0.17.0 // indirect
 	github.com/goliatone/go-options v0.7.2 // indirect
-	github.com/goliatone/go-persistence-bun v0.17.1 // indirect
+	github.com/goliatone/go-persistence-bun v0.18.0 // indirect
 	github.com/goliatone/go-print v0.4.1 // indirect
-	github.com/goliatone/go-repository-bun v0.16.2 // indirect
-	github.com/goliatone/go-repository-cache v0.7.3 // indirect
-	github.com/goliatone/go-router v0.63.3 // indirect
-	github.com/goliatone/go-search v0.14.5 // indirect
-	github.com/goliatone/go-search/adapters/goadmin v0.14.5 // indirect
+	github.com/goliatone/go-repository-bun v0.18.1 // indirect
+	github.com/goliatone/go-repository-cache v0.8.0 // indirect
+	github.com/goliatone/go-router v0.65.3 // indirect
+	github.com/goliatone/go-search v0.15.0 // indirect
+	github.com/goliatone/go-search/adapters/goadmin v0.15.0 // indirect
 	github.com/goliatone/go-slug v0.1.0 // indirect
 	github.com/goliatone/go-template v0.3.1 // indirect
 	github.com/goliatone/go-theme v0.5.2 // indirect
 	github.com/goliatone/go-urlkit v0.7.0 // indirect
-	github.com/goliatone/go-users v0.27.5 // indirect
+	github.com/goliatone/go-users v0.28.0 // indirect
 	github.com/goliatone/hashid v0.2.3 // indirect
 	github.com/goodsign/monday v1.0.2 // indirect
 	github.com/google/cel-go v0.30.0 // indirect

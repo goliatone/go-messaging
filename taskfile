@@ -9,7 +9,7 @@ export LGR_NO_TIMESTAMP=true
 
 GIT_MAIN="main"
 VERSION_FILE="./.version"
-GO_NESTED_MODULES="${GO_NESTED_MODULES:-transport/valkey transport/ws adapters/go-command}"
+GO_NESTED_MODULES="${GO_NESTED_MODULES:-transport/valkey transport/ws adapters/go-command adapters/go-admin}"
 # Quality tools may require a newer compiler than the module's Go baseline.
 # Automatic selection applies only to the isolated `go install` invocations.
 GO_TOOLCHAIN="${GO_TOOLCHAIN:-auto}"
@@ -881,12 +881,18 @@ function _modules:sync_go_messaging {
 
     (
         cd "${dir}" &&
-        go mod edit \
+        GOWORK=off go mod edit \
             -droprequire=github.com/goliatone/go-messaging \
             -require="${root_module}@v${tag}" \
             -dropreplace=github.com/goliatone/go-messaging \
             -dropreplace="${root_module}"
     ) || return 1
+
+    if [ "${dir}" = "adapters/go-admin" ]; then
+        (cd "${dir}" && GOWORK=off go mod edit \
+            -require="github.com/goliatone/go-messaging/transport/valkey@v${tag}" \
+            -dropreplace=github.com/goliatone/go-messaging/transport/valkey) || return 1
+    fi
 
     if [ "${run_tidy}" -eq 1 ]; then
         (cd "${dir}" && go mod tidy) || return 1
@@ -1041,7 +1047,9 @@ function release:preflight {
         lgr E "Release must run on ${main_branch}; current branch is ${current_branch}"
         return 1
     fi
-    if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+    local changes
+    changes=$(git status --porcelain --untracked-files=no) || return 1
+    if [ -n "$changes" ]; then
         echo "Tracked working tree changes are present; commit or stash them before release." >&2
         git status --short --untracked-files=no >&2
         return 1
@@ -1095,6 +1103,9 @@ function release:dry-run {
     while IFS= read -r module_dir; do
         echo "root-requirement: ${module_dir} ${root_module}@${release_tag}"
         echo "removed-replacement: ${module_dir} ${root_module}"
+        if [ "${module_dir}" = "adapters/go-admin" ]; then
+            echo "sibling-requirement: ${module_dir} github.com/goliatone/go-messaging/transport/valkey@${release_tag}"
+        fi
         if [ "${module_dir}" = "adapters/go-command" ]; then
             command_version=$(_module:required_version "${module_dir}/go.mod" "github.com/goliatone/go-command")
             if [ -z "${command_version}" ]; then
