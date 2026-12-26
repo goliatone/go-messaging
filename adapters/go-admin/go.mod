@@ -4,8 +4,7 @@ go 1.26.5
 
 require (
 	github.com/goliatone/go-admin v0.142.1
-	github.com/goliatone/go-messaging v0.3.4
-	github.com/goliatone/go-messaging/transport/valkey v0.3.4
+	github.com/goliatone/go-messaging/transport/valkey v0.4.0
 )
 
 require (
@@ -72,6 +71,7 @@ require (
 	github.com/goliatone/go-job v0.20.0 // indirect
 	github.com/goliatone/go-logger v0.10.1 // indirect
 	github.com/goliatone/go-masker v0.2.0 // indirect
+	github.com/goliatone/go-messaging v0.4.0
 	github.com/goliatone/go-notifications v0.17.0 // indirect
 	github.com/goliatone/go-options v0.7.2 // indirect
 	github.com/goliatone/go-persistence-bun v0.18.0 // indirect

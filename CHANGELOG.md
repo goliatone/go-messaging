@@ -1,6 +1,20 @@
 # Changelog
 
+# [0.4.0](https://github.com/goliatone/go-messaging/compare/v0.3.4...v0.4.0) - (2026-12-26)
+
+## <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Align verified Bun and consumer module versions ([9f1b10c](https://github.com/goliatone/go-messaging/commit/9f1b10cdf46dddaf75ef617e790281a0999c0666))  - (goliatone)
+- Update deps ([a1ab6ae](https://github.com/goliatone/go-messaging/commit/a1ab6aec5190a437c87a18c73a9390a7e946ac97))  - (goliatone)
+
 # [0.3.4](https://github.com/goliatone/go-messaging/compare/v0.3.3...v0.3.4) - (2026-10-29)
+
+
+New patch release: v0.3.4
+
+## <!-- 13 -->📦 Bumps
+
+- Bump version: v0.3.4 ([57bc8e3](https://github.com/goliatone/go-messaging/commit/57bc8e38b0a150535b32bfefb87a0dc128252303))  - (goliatone)
 
 ## <!-- 7 -->⚙️ Miscellaneous Tasks
 
