@@ -204,8 +204,12 @@ github.com/goliatone/go-masker v0.2.0 h1:M+Xx+AVJqTpNCQNPrPgVL6ft7oao5oT+/jQ+G8X
 github.com/goliatone/go-masker v0.2.0/go.mod h1:n+AV93IO1rNI35kjbjfV1gMkjuIOSDVEzfhABTlCf4U=
 github.com/goliatone/go-messaging v0.3.4 h1:aZJ8YnO8XexUjZki/9DAX1l4kiMEGQb/cjvBre4Ar/Y=
 github.com/goliatone/go-messaging v0.3.4/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
+github.com/goliatone/go-messaging v0.4.0 h1:PCuE+KWoTO5FT1ps1ia9/XD+AImcAS3mMigNvDRk62Y=
+github.com/goliatone/go-messaging v0.4.0/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
 github.com/goliatone/go-messaging/transport/valkey v0.3.4 h1:gHb4g0d6xJFaIaXqGB5FAMWWhi961+RZCTKacY0QpBU=
 github.com/goliatone/go-messaging/transport/valkey v0.3.4/go.mod h1:t5gQg/FSkG71ahVFz4DBvUPvTZRlLn0N5CX6KpuuI2c=
+github.com/goliatone/go-messaging/transport/valkey v0.4.0 h1:T7juXepVKcyErzaMP7Vsv41JMaNEEl/F7vsWRKWzvno=
+github.com/goliatone/go-messaging/transport/valkey v0.4.0/go.mod h1:Uk7VeUyv1yq61Cs3rxnYhL8zfx72QCEFVPE+2/oIwfA=
 github.com/goliatone/go-notifications v0.16.4 h1:ovWOB6+ICMfRwkE55gm4SALG3DZOdReIMuVS0IBC5rk=
 github.com/goliatone/go-notifications v0.16.4/go.mod h1:4BHRkjhBPDt6pF4/GVQrcnhbfl1ZqXnbS4SoCa6/C4k=
 github.com/goliatone/go-notifications v0.17.0 h1:jB+XEItJsAIHMgXxBf0WsELMCIrXwPjXuJSrrUMmGRg=

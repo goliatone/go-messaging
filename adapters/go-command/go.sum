@@ -30,6 +30,8 @@ github.com/goliatone/go-messaging v0.3.2 h1:xHpznkIHCDabti4pkX7rk2fLHrA/mSmS/rTj
 github.com/goliatone/go-messaging v0.3.2/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
 github.com/goliatone/go-messaging v0.3.3 h1:zTKN1SCnMtpOpPoOaQEERTH+3r3Q2N3GfO4U6rJpkPM=
 github.com/goliatone/go-messaging v0.3.3/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
+github.com/goliatone/go-messaging v0.4.0 h1:PCuE+KWoTO5FT1ps1ia9/XD+AImcAS3mMigNvDRk62Y=
+github.com/goliatone/go-messaging v0.4.0/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
 github.com/google/go-cmp v0.5.9 h1:O2Tfq5qg4qc4AmwVlvv0oLiVAGB7enBSJ2x2DqQFi38=
 github.com/google/go-cmp v0.5.9/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUqJM=

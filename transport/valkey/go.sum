@@ -15,6 +15,8 @@ github.com/goliatone/go-messaging v0.2.0 h1:04Evcy0BUp5mXKzRBmZqDlrcH4EMpAqlNz/K
 github.com/goliatone/go-messaging v0.2.0/go.mod h1:u/N5vVZpV+v3E5TJ8zYBhlpnbvjZhWBTd6aqfUCjYzk=
 github.com/goliatone/go-messaging v0.3.3 h1:zTKN1SCnMtpOpPoOaQEERTH+3r3Q2N3GfO4U6rJpkPM=
 github.com/goliatone/go-messaging v0.3.3/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
+github.com/goliatone/go-messaging v0.4.0 h1:PCuE+KWoTO5FT1ps1ia9/XD+AImcAS3mMigNvDRk62Y=
+github.com/goliatone/go-messaging v0.4.0/go.mod h1:lO6qqAZDJ29SS+3xDuwyt70sQDl1ExkxelLnz9cJn54=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 github.com/kr/pretty v0.1.0 h1:L/CwN0zerZDmRFUapSPitk6f+Q3+0za1rQkzVuMiMFI=
